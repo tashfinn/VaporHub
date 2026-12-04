@@ -1,0 +1,9 @@
+/* Makes the block editor look closer to the live site. */
+@font-face { font-family: "Montserrat"; src: url("../fonts/montserrat-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/inter-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+body { font-family: "Inter", system-ui, sans-serif; font-size: 15.5px; line-height: 1.6; color: #18241D; }
+h1, h2, h3, h4, h5, h6 { font-family: "Montserrat", "Inter", sans-serif; color: #102018; font-weight: 800; line-height: 1.2; }
+a { color: #338861; }
+.wp-block-button__link { background: #338861; border-radius: 999px; font-family: "Montserrat", sans-serif; font-weight: 700; }
+details.wp-block-details { border: 1px solid #DCE8E1; border-radius: 14px; padding: 14px 18px; margin-bottom: 12px; }
+details.wp-block-details summary { font-family: "Montserrat", sans-serif; font-weight: 700; }

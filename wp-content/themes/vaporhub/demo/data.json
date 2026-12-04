@@ -1,0 +1,292 @@
+{
+  "categories": [
+    { "slug": "disposables", "name": "Disposable Vapes", "parent": "", "img": { "kind": "disposable", "c1": "#3BB273", "c2": "#1F6E4A" }, "desc": "Ready-to-use disposable vapes in a wide range of flavours and puff counts. No refilling, no charging hassle, just open and enjoy." },
+    { "slug": "pod-systems", "name": "Pod Systems", "parent": "", "img": { "kind": "pod", "c1": "#2F3E46", "c2": "#52796F" }, "desc": "Compact refillable pod kits that are easy to use, easy to carry and kind on your wallet over time." },
+    { "slug": "e-liquids", "name": "E-Liquids", "parent": "", "img": { "kind": "bottle", "c1": "#F4A259", "c2": "#BC4B51" }, "desc": "Nic salt and freebase e-liquids in fruity, menthol, dessert and tobacco profiles." },
+    { "slug": "nic-salts", "name": "Nic Salts", "parent": "e-liquids", "img": { "kind": "bottle", "c1": "#5BC0EB", "c2": "#2E86AB" }, "desc": "Smooth nicotine salt e-liquids made for pod systems and low-wattage devices." },
+    { "slug": "freebase", "name": "Freebase E-Liquids", "parent": "e-liquids", "img": { "kind": "bottle", "c1": "#E56B6F", "c2": "#B56576" }, "desc": "Classic freebase e-liquids in larger bottles, made for sub-ohm tanks and mods." },
+    { "slug": "devices-mods", "name": "Devices & Mods", "parent": "", "img": { "kind": "mod", "c1": "#34495E", "c2": "#22313F" }, "desc": "Starter kits, vape pens and box mods for every level of experience." },
+    { "slug": "accessories", "name": "Accessories", "parent": "", "img": { "kind": "case", "c1": "#338861", "c2": "#1F5C40" }, "desc": "Replacement coils and pods, batteries, chargers, cases and everything else you need to keep vaping." },
+    { "slug": "coils-pods", "name": "Coils & Pods", "parent": "accessories", "img": { "kind": "coils", "c1": "#9AA5B1", "c2": "#52606D" }, "desc": "Replacement coils and refillable pods for your device." },
+    { "slug": "batteries-chargers", "name": "Batteries & Chargers", "parent": "accessories", "img": { "kind": "battery", "c1": "#F9C74F", "c2": "#F3722C" }, "desc": "Rechargeable batteries, chargers and cables." }
+  ],
+  "brands": [
+    { "slug": "novaro", "name": "Novaro", "color": "#2E7D5B", "symbol": "circle", "desc": "Demo brand. Replace with a real brand name, logo and description." },
+    { "slug": "kyvo", "name": "Kyvo", "color": "#1F6FB2", "symbol": "square", "desc": "Demo brand. Replace with a real brand name, logo and description." },
+    { "slug": "lumixa", "name": "Lumixa", "color": "#7B3FA0", "symbol": "diamond", "desc": "Demo brand. Replace with a real brand name, logo and description." },
+    { "slug": "drift-labs", "name": "Drift Labs", "color": "#D9691E", "symbol": "wave", "desc": "Demo brand. Replace with a real brand name, logo and description." },
+    { "slug": "orbex", "name": "Orbex", "color": "#263238", "symbol": "ring", "desc": "Demo brand. Replace with a real brand name, logo and description." },
+    { "slug": "saltline", "name": "Saltline", "color": "#00897B", "symbol": "drop", "desc": "Demo brand. Replace with a real brand name, logo and description." }
+  ],
+  "attributes": [
+    { "slug": "flavor", "name": "Flavour" },
+    { "slug": "nicotine-strength", "name": "Nicotine Strength" },
+    { "slug": "color", "name": "Colour" }
+  ],
+  "products": [
+    {
+      "slug": "novaro-bar-6000", "name": "Novaro Bar 6000 Disposable", "type": "variable", "cats": ["disposables"], "brand": "novaro",
+      "price": "55", "sale": "", "sku": "DEMO-NB6000", "stock": 40, "featured": true, "badge": "Hot", "tags": ["Best Seller"],
+      "short": "A slim, pocket-friendly disposable with up to 6,000 puffs, a mesh coil for full flavour and a USB-C port to top up the battery.",
+      "intro": "The Novaro Bar 6000 is made for vapers who want strong flavour without any setup. It arrives pre-filled and charged, so you can use it straight out of the box.",
+      "features": ["Up to 6,000 puffs per device", "Mesh coil for consistent flavour", "Rechargeable via USB-C", "Draw-activated, no buttons"],
+      "specs": { "Puffs": "Up to 6,000", "E-liquid": "14 ml, pre-filled", "Battery": "650 mAh, USB-C rechargeable", "Coil": "Mesh" },
+      "attributes": [ { "tax": "flavor", "options": ["Mint Ice", "Blue Razz Ice", "Watermelon Chill", "Strawberry Kiwi"], "variation": true } ],
+      "img": { "kind": "disposable", "c1": "#3BB273", "c2": "#1F6E4A" },
+      "gallery": [ { "kind": "disposable", "c1": "#4A90E2", "c2": "#1C4E8A" }, { "kind": "disposable", "c1": "#EF476F", "c2": "#A4133C" } ]
+    },
+    {
+      "slug": "kyvo-cube-9000", "name": "Kyvo Cube 9000 Disposable", "type": "variable", "cats": ["disposables"], "brand": "kyvo",
+      "price": "65", "sale": "59", "sku": "DEMO-KC9000", "stock": 35, "featured": true, "badge": "", "tags": ["Best Seller"],
+      "short": "A compact box-style disposable with a battery and e-liquid level display and up to 9,000 puffs.",
+      "intro": "The Kyvo Cube 9000 packs a large e-liquid capacity into a palm-sized body. The small display shows how much battery and e-liquid is left, so you are never caught out.",
+      "features": ["Up to 9,000 puffs", "Battery and e-liquid level display", "Dual mesh coil", "USB-C fast charging"],
+      "specs": { "Puffs": "Up to 9,000", "E-liquid": "18 ml, pre-filled", "Battery": "650 mAh, USB-C rechargeable", "Display": "Battery and e-liquid level" },
+      "attributes": [ { "tax": "flavor", "options": ["Grape Ice", "Mango Peach", "Cool Mint", "Blueberry Raspberry"], "variation": true } ],
+      "img": { "kind": "boxdisposable", "c1": "#8E7DBE", "c2": "#4B3F72" },
+      "gallery": [ { "kind": "boxdisposable", "c1": "#F9A03F", "c2": "#C0582B" } ]
+    },
+    {
+      "slug": "lumixa-stick-800", "name": "Lumixa Stick 800 Disposable", "type": "simple", "cats": ["disposables"], "brand": "lumixa",
+      "price": "35", "sale": "", "sku": "DEMO-LS800", "stock": 60, "featured": false, "badge": "", "tags": [],
+      "short": "A light, pen-shaped disposable with up to 800 puffs. Ideal as a backup or for trying a new flavour.",
+      "intro": "The Lumixa Stick 800 is about the size of a pen and weighs next to nothing. It is a simple way to try a new flavour or keep a spare in your bag.",
+      "features": ["Up to 800 puffs", "Ultra-light pen shape", "Draw-activated", "Ready to use out of the box"],
+      "specs": { "Puffs": "Up to 800", "E-liquid": "2 ml, pre-filled", "Battery": "550 mAh, non-rechargeable", "Flavour": "Peach Ice" },
+      "attributes": [],
+      "img": { "kind": "disposable", "c1": "#FFB4A2", "c2": "#E5989B" },
+      "gallery": []
+    },
+    {
+      "slug": "drift-labs-max-12000", "name": "Drift Labs Max 12000 Disposable", "type": "variable", "cats": ["disposables"], "brand": "drift-labs",
+      "price": "79", "sale": "", "sku": "DEMO-DM12K", "stock": 25, "featured": true, "badge": "New", "tags": ["New Arrival"],
+      "short": "A long-lasting disposable with up to 12,000 puffs, an adjustable airflow ring and a smart display.",
+      "intro": "The Drift Labs Max 12000 is built for heavy use. Twist the airflow ring to switch between a tight mouth-to-lung draw and a more open draw.",
+      "features": ["Up to 12,000 puffs", "Adjustable airflow", "Smart display", "Dual mesh coil"],
+      "specs": { "Puffs": "Up to 12,000", "E-liquid": "20 ml, pre-filled", "Battery": "850 mAh, USB-C rechargeable", "Airflow": "Adjustable" },
+      "attributes": [ { "tax": "flavor", "options": ["Watermelon Chill", "Lemon Lime", "Strawberry Banana"], "variation": true } ],
+      "img": { "kind": "boxdisposable", "c1": "#F4845F", "c2": "#C2410C" },
+      "gallery": []
+    },
+    {
+      "slug": "orbex-mini-2500", "name": "Orbex Mini 2500 Disposable", "type": "simple", "cats": ["disposables"], "brand": "orbex",
+      "price": "45", "sale": "39", "sku": "DEMO-OM2500", "stock": 50, "featured": false, "badge": "", "tags": [],
+      "short": "A small, rounded disposable with up to 2,500 puffs and a soft-touch finish.",
+      "intro": "The Orbex Mini 2500 sits comfortably in the hand and gives a smooth, cool draw. A good everyday option for lighter vapers.",
+      "features": ["Up to 2,500 puffs", "Soft-touch finish", "Smooth mouth-to-lung draw", "Compact size"],
+      "specs": { "Puffs": "Up to 2,500", "E-liquid": "6 ml, pre-filled", "Battery": "850 mAh, non-rechargeable", "Flavour": "Cool Mint" },
+      "attributes": [],
+      "img": { "kind": "disposable", "c1": "#43AA8B", "c2": "#255F4C" },
+      "gallery": []
+    },
+    {
+      "slug": "novaro-bar-pro-15000", "name": "Novaro Bar Pro 15000 Disposable", "type": "simple", "cats": ["disposables"], "brand": "novaro",
+      "price": "95", "sale": "", "sku": "DEMO-NBP15K", "stock": 20, "featured": false, "badge": "New", "tags": ["New Arrival"],
+      "short": "The flagship Novaro disposable with up to 15,000 puffs, a full-colour display and two power modes.",
+      "intro": "The Novaro Bar Pro 15000 adds a colour display and two power modes to the classic Bar shape. Switch to boost mode for denser vapour, or eco mode to make it last longer.",
+      "features": ["Up to 15,000 puffs", "Full-colour display", "Eco and boost power modes", "USB-C fast charging"],
+      "specs": { "Puffs": "Up to 15,000", "E-liquid": "22 ml, pre-filled", "Battery": "900 mAh, USB-C rechargeable", "Flavour": "Double Apple" },
+      "attributes": [],
+      "img": { "kind": "disposable", "c1": "#2A9D8F", "c2": "#264653" },
+      "gallery": []
+    },
+    {
+      "slug": "disposable-party-pack", "name": "Disposable Party Pack (3 Devices)", "type": "simple", "cats": ["disposables"], "brand": "novaro",
+      "price": "165", "sale": "139", "sku": "DEMO-PACK3", "stock": 15, "featured": true, "badge": "Bundle", "tags": ["Bundle"],
+      "short": "Three Novaro Bar 6000 disposables in three different flavours, at a bundle price.",
+      "intro": "Can't pick one flavour? The Party Pack gives you three Novaro Bar 6000 devices in three flavours for less than buying them one by one.",
+      "features": ["3 x Novaro Bar 6000", "3 different flavours", "Save compared with single devices", "Great for trying new flavours"],
+      "specs": { "Contents": "3 disposable devices", "Puffs": "Up to 6,000 each", "Flavours": "Mint Ice, Blue Razz Ice, Watermelon Chill" },
+      "attributes": [],
+      "img": { "kind": "bundle", "c1": "#3BB273", "c2": "#1F6E4A" },
+      "gallery": []
+    },
+    {
+      "slug": "kyvo-pod-one-kit", "name": "Kyvo Pod One Kit", "type": "variable", "cats": ["pod-systems"], "brand": "kyvo",
+      "price": "129", "sale": "", "sku": "DEMO-KPO", "stock": 30, "featured": true, "badge": "", "tags": ["Best Seller"],
+      "short": "An easy refillable pod kit with a side-fill pod, auto-draw and a battery that lasts all day.",
+      "intro": "The Kyvo Pod One is a great first refillable device. Fill the pod from the side, clip it in and draw. There are no settings to learn.",
+      "features": ["Side-fill 2 ml pod", "Auto-draw and button fire", "1000 mAh battery", "Works with nic salts"],
+      "specs": { "Battery": "1000 mAh", "Pod capacity": "2 ml", "Coil": "0.8 ohm mesh", "Charging": "USB-C" },
+      "attributes": [ { "tax": "color", "options": ["Graphite", "Forest Green", "Silver"], "variation": true } ],
+      "img": { "kind": "pod", "c1": "#2F3E46", "c2": "#52796F" },
+      "gallery": [ { "kind": "pod", "c1": "#2D6A4F", "c2": "#1B4332" }, { "kind": "pod", "c1": "#ADB5BD", "c2": "#6C757D" } ]
+    },
+    {
+      "slug": "lumixa-air-pod-kit", "name": "Lumixa Air Pod Kit", "type": "simple", "cats": ["pod-systems"], "brand": "lumixa",
+      "price": "99", "sale": "85", "sku": "DEMO-LAP", "stock": 28, "featured": false, "badge": "", "tags": [],
+      "short": "A featherweight pod kit with a clear pod window so you can always see your e-liquid level.",
+      "intro": "The Lumixa Air weighs less than a set of keys and slips into any pocket. The clear pod shows how much e-liquid is left at a glance.",
+      "features": ["Clear 2 ml pod", "Featherweight body", "Draw-activated", "USB-C charging"],
+      "specs": { "Battery": "650 mAh", "Pod capacity": "2 ml", "Coil": "1.0 ohm", "Charging": "USB-C" },
+      "attributes": [],
+      "img": { "kind": "pod", "c1": "#B5838D", "c2": "#6D597A" },
+      "gallery": []
+    },
+    {
+      "slug": "drift-labs-pod-x", "name": "Drift Labs Pod X", "type": "simple", "cats": ["pod-systems"], "brand": "drift-labs",
+      "price": "169", "sale": "", "sku": "DEMO-DPX", "stock": 18, "featured": false, "badge": "New", "tags": ["New Arrival"],
+      "short": "An adjustable-wattage pod mod with a 1500 mAh battery, a small screen and swappable coils.",
+      "intro": "The Pod X gives you more control than a simple pod. Set the wattage, change the coil and adjust the airflow to tune your vape.",
+      "features": ["5 to 30 W adjustable", "1500 mAh battery", "Replaceable coils", "Adjustable airflow"],
+      "specs": { "Battery": "1500 mAh", "Output": "5 to 30 W", "Pod capacity": "3 ml", "Coils": "0.4 and 0.8 ohm" },
+      "attributes": [],
+      "img": { "kind": "pod", "c1": "#E76F51", "c2": "#9C3D21" },
+      "gallery": []
+    },
+    {
+      "slug": "orbex-flow-pod-kit", "name": "Orbex Flow Pod Kit", "type": "simple", "cats": ["pod-systems"], "brand": "orbex",
+      "price": "149", "sale": "", "sku": "DEMO-OFP", "stock": 22, "featured": false, "badge": "", "tags": [],
+      "short": "A sleek aluminium pod kit with a leak-resistant pod and a smooth, quiet draw.",
+      "intro": "The Orbex Flow has an aluminium body and a leak-resistant pod design, so it is ready to go everywhere with you.",
+      "features": ["Aluminium body", "Leak-resistant pod", "Quiet, smooth draw", "Fast USB-C charging"],
+      "specs": { "Battery": "1100 mAh", "Pod capacity": "2.5 ml", "Coil": "0.6 ohm mesh", "Charging": "USB-C" },
+      "attributes": [],
+      "img": { "kind": "pod", "c1": "#495057", "c2": "#212529" },
+      "gallery": []
+    },
+    {
+      "slug": "saltline-mango-ice-nic-salt", "name": "Saltline Mango Ice Nic Salt 30ml", "type": "variable", "cats": ["e-liquids", "nic-salts"], "brand": "saltline",
+      "price": "45", "sale": "", "sku": "DEMO-SMI30", "stock": 45, "featured": true, "badge": "", "tags": ["Best Seller"],
+      "short": "Ripe mango with a cool finish, in a smooth nic salt blend for pod devices.",
+      "intro": "Saltline Mango Ice blends sweet, ripe mango with a light cooling note. The nic salt base keeps the throat hit smooth.",
+      "features": ["30 ml bottle", "Nic salt formula", "Made for pod systems", "Child-resistant cap"],
+      "specs": { "Volume": "30 ml", "Base": "Nic salt", "VG/PG": "50/50", "Flavour": "Mango, cooling" },
+      "attributes": [ { "tax": "nicotine-strength", "options": ["10mg", "20mg"], "variation": true } ],
+      "img": { "kind": "bottle", "c1": "#F9C74F", "c2": "#F3722C" },
+      "gallery": []
+    },
+    {
+      "slug": "saltline-blue-razz-nic-salt", "name": "Saltline Blue Razz Nic Salt 30ml", "type": "variable", "cats": ["e-liquids", "nic-salts"], "brand": "saltline",
+      "price": "45", "sale": "", "sku": "DEMO-SBR30", "stock": 40, "featured": false, "badge": "", "tags": [],
+      "short": "A tangy blue raspberry nic salt with a sweet candy finish.",
+      "intro": "Saltline Blue Razz is a bright, tangy blue raspberry flavour with a sweet candy finish. Smooth enough for all-day vaping.",
+      "features": ["30 ml bottle", "Nic salt formula", "Made for pod systems", "Child-resistant cap"],
+      "specs": { "Volume": "30 ml", "Base": "Nic salt", "VG/PG": "50/50", "Flavour": "Blue raspberry candy" },
+      "attributes": [ { "tax": "nicotine-strength", "options": ["10mg", "20mg"], "variation": true } ],
+      "img": { "kind": "bottle", "c1": "#4CC9F0", "c2": "#3A0CA3" },
+      "gallery": []
+    },
+    {
+      "slug": "saltline-classic-tobacco-nic-salt", "name": "Saltline Classic Tobacco Nic Salt 30ml", "type": "simple", "cats": ["e-liquids", "nic-salts"], "brand": "saltline",
+      "price": "45", "sale": "", "sku": "DEMO-SCT30", "stock": 30, "featured": false, "badge": "", "tags": [],
+      "short": "A rich, slightly sweet tobacco nic salt for vapers who prefer a classic taste.",
+      "intro": "Saltline Classic Tobacco has a warm, rounded tobacco taste with a hint of caramel. A good choice for smokers switching to vaping.",
+      "features": ["30 ml bottle", "Nic salt formula", "20 mg strength", "Child-resistant cap"],
+      "specs": { "Volume": "30 ml", "Base": "Nic salt", "Strength": "20 mg", "Flavour": "Tobacco, caramel" },
+      "attributes": [],
+      "img": { "kind": "bottle", "c1": "#B08968", "c2": "#7F5539" },
+      "gallery": []
+    },
+    {
+      "slug": "drift-labs-strawberry-cream-freebase", "name": "Drift Labs Strawberry Cream 60ml", "type": "variable", "cats": ["e-liquids", "freebase"], "brand": "drift-labs",
+      "price": "75", "sale": "", "sku": "DEMO-DSC60", "stock": 25, "featured": false, "badge": "", "tags": [],
+      "short": "Fresh strawberries and smooth vanilla cream in a 60 ml freebase e-liquid for sub-ohm tanks.",
+      "intro": "Strawberry Cream combines juicy strawberries with a smooth vanilla cream. The 70/30 VG/PG mix makes dense clouds in sub-ohm tanks.",
+      "features": ["60 ml bottle", "70/30 VG/PG for sub-ohm", "Dessert profile", "Child-resistant cap"],
+      "specs": { "Volume": "60 ml", "Base": "Freebase", "VG/PG": "70/30", "Flavour": "Strawberry, vanilla cream" },
+      "attributes": [ { "tax": "nicotine-strength", "options": ["3mg", "6mg"], "variation": true } ],
+      "img": { "kind": "bottle", "c1": "#FF8FA3", "c2": "#C9184A" },
+      "gallery": []
+    },
+    {
+      "slug": "novaro-menthol-breeze-freebase", "name": "Novaro Menthol Breeze 100ml", "type": "variable", "cats": ["e-liquids", "freebase"], "brand": "novaro",
+      "price": "89", "sale": "79", "sku": "DEMO-NMB100", "stock": 20, "featured": false, "badge": "", "tags": [],
+      "short": "An icy, clean menthol freebase e-liquid in a large 100 ml bottle.",
+      "intro": "Menthol Breeze is crisp and cool from the first puff to the last. The large 100 ml bottle is great value for regular sub-ohm vapers.",
+      "features": ["100 ml bottle", "70/30 VG/PG for sub-ohm", "Strong menthol", "Child-resistant cap"],
+      "specs": { "Volume": "100 ml", "Base": "Freebase", "VG/PG": "70/30", "Flavour": "Menthol" },
+      "attributes": [ { "tax": "nicotine-strength", "options": ["0mg", "3mg"], "variation": true } ],
+      "img": { "kind": "bottle", "c1": "#90E0EF", "c2": "#0077B6" },
+      "gallery": []
+    },
+    {
+      "slug": "orbex-vector-80w-kit", "name": "Orbex Vector 80W Kit", "type": "simple", "cats": ["devices-mods"], "brand": "orbex",
+      "price": "249", "sale": "", "sku": "DEMO-OV80", "stock": 12, "featured": true, "badge": "", "tags": [],
+      "short": "A compact 80 W box mod with a sub-ohm tank, a bright screen and a single 18650 battery.",
+      "intro": "The Orbex Vector 80W is a compact mod kit that is easy to set up. It comes with a matching sub-ohm tank and two coils.",
+      "features": ["5 to 80 W output", "Matching 4 ml sub-ohm tank", "Bright colour screen", "Uses one 18650 battery (sold separately)"],
+      "specs": { "Output": "5 to 80 W", "Battery": "1 x 18650, not included", "Tank": "4 ml", "Coils": "0.2 and 0.3 ohm" },
+      "attributes": [],
+      "img": { "kind": "mod", "c1": "#34495E", "c2": "#22313F" },
+      "gallery": []
+    },
+    {
+      "slug": "kyvo-titan-200w-box-mod", "name": "Kyvo Titan 200W Box Mod", "type": "simple", "cats": ["devices-mods"], "brand": "kyvo",
+      "price": "329", "sale": "", "sku": "DEMO-KT200", "stock": 8, "featured": false, "badge": "", "tags": [],
+      "short": "A powerful dual-battery box mod with up to 200 W of output and a large display.",
+      "intro": "The Kyvo Titan is made for experienced vapers who want full control. Two batteries give long life and up to 200 W of power.",
+      "features": ["Up to 200 W", "Dual 18650 batteries (sold separately)", "Temperature control", "Large display"],
+      "specs": { "Output": "5 to 200 W", "Battery": "2 x 18650, not included", "Modes": "Power, temperature control, bypass", "Thread": "510" },
+      "attributes": [],
+      "img": { "kind": "mod", "c1": "#1F6FB2", "c2": "#0B3C5D" },
+      "gallery": []
+    },
+    {
+      "slug": "lumixa-pen-30-starter-kit", "name": "Lumixa Pen 30 Starter Kit", "type": "simple", "cats": ["devices-mods"], "brand": "lumixa",
+      "price": "159", "sale": "", "sku": "DEMO-LP30", "stock": 16, "featured": false, "badge": "", "tags": [],
+      "short": "A pen-style starter kit with a built-in battery, a top-fill tank and one-button operation.",
+      "intro": "The Lumixa Pen 30 is a simple starter kit. Fill the tank from the top, press the button and vape. It is easy to clean and easy to carry.",
+      "features": ["Built-in 1600 mAh battery", "Top-fill 2 ml tank", "One-button operation", "USB-C charging"],
+      "specs": { "Battery": "1600 mAh, built in", "Tank": "2 ml", "Coil": "0.6 ohm", "Charging": "USB-C" },
+      "attributes": [],
+      "img": { "kind": "pen", "c1": "#7B3FA0", "c2": "#4A1D6B" },
+      "gallery": []
+    },
+    {
+      "slug": "kyvo-pod-one-replacement-pods", "name": "Kyvo Pod One Replacement Pods (3 Pack)", "type": "simple", "cats": ["accessories", "coils-pods"], "brand": "kyvo",
+      "price": "39", "sale": "", "sku": "DEMO-KPO-P3", "stock": 70, "featured": false, "badge": "", "tags": [],
+      "short": "Three refillable replacement pods for the Kyvo Pod One kit.",
+      "intro": "Keep your Kyvo Pod One tasting fresh. Each pack has three side-fill pods with built-in 0.8 ohm mesh coils.",
+      "features": ["3 pods per pack", "Built-in 0.8 ohm mesh coil", "2 ml capacity", "Side-fill design"],
+      "specs": { "Contents": "3 pods", "Capacity": "2 ml each", "Coil": "0.8 ohm mesh", "Fits": "Kyvo Pod One" },
+      "attributes": [],
+      "img": { "kind": "pods", "c1": "#52796F", "c2": "#2F3E46" },
+      "gallery": []
+    },
+    {
+      "slug": "orbex-mesh-coils-pack", "name": "Orbex Mesh Coils 0.4 ohm (5 Pack)", "type": "simple", "cats": ["accessories", "coils-pods"], "brand": "orbex",
+      "price": "49", "sale": "", "sku": "DEMO-OMC5", "stock": 55, "featured": false, "badge": "", "tags": [],
+      "short": "Five 0.4 ohm mesh replacement coils for the Orbex Vector tank.",
+      "intro": "Fresh coils make a big difference to flavour. This pack has five 0.4 ohm mesh coils for the Orbex Vector tank.",
+      "features": ["5 coils per pack", "0.4 ohm mesh", "Best at 40 to 55 W", "Fits Orbex Vector tank"],
+      "specs": { "Contents": "5 coils", "Resistance": "0.4 ohm", "Wattage": "40 to 55 W", "Fits": "Orbex Vector tank" },
+      "attributes": [],
+      "img": { "kind": "coils", "c1": "#9AA5B1", "c2": "#52606D" },
+      "gallery": []
+    },
+    {
+      "slug": "lumixa-usb-c-fast-cable", "name": "Lumixa USB-C Fast Charging Cable", "type": "simple", "cats": ["accessories", "batteries-chargers"], "brand": "lumixa",
+      "price": "25", "sale": "", "sku": "DEMO-LUC", "stock": 90, "featured": false, "badge": "", "tags": [],
+      "short": "A 1 metre braided USB-C cable for fast, safe charging of your device.",
+      "intro": "A tough braided USB-C cable that works with most modern vape devices and phones.",
+      "features": ["1 metre braided cable", "USB-A to USB-C", "Fast charging support", "Reinforced connectors"],
+      "specs": { "Length": "1 m", "Connectors": "USB-A to USB-C", "Material": "Braided nylon" },
+      "attributes": [],
+      "img": { "kind": "cable", "c1": "#7B3FA0", "c2": "#4A1D6B" },
+      "gallery": []
+    },
+    {
+      "slug": "drift-labs-21700-battery", "name": "Drift Labs 21700 Battery 4000mAh", "type": "simple", "cats": ["accessories", "batteries-chargers"], "brand": "drift-labs",
+      "price": "55", "sale": "", "sku": "DEMO-D21700", "stock": 40, "featured": false, "badge": "", "tags": [],
+      "short": "A high-drain 21700 rechargeable battery for box mods that take 21700 cells.",
+      "intro": "A high-drain 21700 cell for long sessions. Always use a proper external charger and a battery case when carrying spare batteries.",
+      "features": ["4000 mAh capacity", "High-drain rating", "Flat top", "Use with a proper charger"],
+      "specs": { "Size": "21700", "Capacity": "4000 mAh", "Type": "Rechargeable Li-ion" },
+      "attributes": [],
+      "img": { "kind": "battery", "c1": "#F9C74F", "c2": "#F3722C" },
+      "gallery": []
+    },
+    {
+      "slug": "vapor-hub-carry-case", "name": "Vapor Hub Carry Case", "type": "simple", "cats": ["accessories"], "brand": "",
+      "price": "35", "sale": "", "sku": "DEMO-VHC", "stock": 30, "featured": false, "badge": "", "tags": [],
+      "short": "A padded zip case that holds a device, spare pods and a cable.",
+      "intro": "Keep your kit protected. The padded case has elastic loops for pods and coils and a mesh pocket for a cable.",
+      "features": ["Padded shell", "Elastic loops for pods and coils", "Mesh cable pocket", "Zip closure"],
+      "specs": { "Size": "18 x 9 x 5 cm", "Material": "Padded fabric" },
+      "attributes": [],
+      "img": { "kind": "case", "c1": "#338861", "c2": "#1F5C40" },
+      "gallery": []
+    }
+  ]
+}

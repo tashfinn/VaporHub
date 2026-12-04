@@ -1,0 +1,25 @@
+# Never commit these
+wp-config.php
+.env
+.env.*
+*.sql
+*.sql.gz
+*.log
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/backups/
+# WordPress core (installed separately)
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/xmlrpc.php
+# Third-party plugins (install from wordpress.org)
+wp-content/plugins/
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
