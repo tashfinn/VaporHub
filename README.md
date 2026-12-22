@@ -6,7 +6,7 @@
 ![JavaScript](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?logo=javascript&logoColor=black)
 ![Client project](https://img.shields.io/badge/Client-Dubai%2C%20UAE-1F5C40)
 
-A custom WordPress + WooCommerce theme built from scratch for **Vapor Hub**, an online vape shop in Dubai, UAE. Live at **vaporhub.ae** (launching soon).
+A custom WordPress + WooCommerce theme built from scratch for **Vapor Hub**, an online vape shop in Dubai, UAE. Live at [vaporhub.ae](https://vaporhub.ae).
 
 ![Homepage](screenshots/02-homepage-desktop.jpg)
 

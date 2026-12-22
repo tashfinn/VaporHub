@@ -10,7 +10,7 @@ A vape retailer in Dubai, UAE, trading as **Vapor Hub**. The company's legal nam
 
 ## Live domain
 
-**vaporhub.ae** (launching soon)
+**vaporhub.ae** (live)
 
 ## Platform
 
